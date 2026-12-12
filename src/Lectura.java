@@ -16,6 +16,7 @@ public class Lectura {
         return numValor;
     }
 
+
     @Override
     public String toString() {
         String s;
